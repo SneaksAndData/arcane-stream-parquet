@@ -32,7 +32,7 @@ lazy val plugin = (project in file("."))
     name := "arcane-stream-parquet",
     idePackagePrefix := Some("com.sneaksanddata.arcane.stream_parquet"),
 
-    libraryDependencies += "com.sneaksanddata" % "arcane-framework_3" % "2.3.2-56-g096fea2",
+    libraryDependencies += "com.sneaksanddata" % "arcane-framework_3" % "2.3.2-63-g2e182f4",
     libraryDependencies += "io.netty" % "netty-tcnative-boringssl-static" % "2.0.74.Final",
 
     // Test dependencies
